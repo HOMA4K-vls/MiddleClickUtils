@@ -3,8 +3,8 @@
 	"package": "com.homa4kvls.quickclip.client.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"ExampleClientMixin",
-		"AbstractContainerScreenAccessor"
+		"AbstractContainerScreenAccessor",
+		"ChatComponentAccessor"
 	],
 	"injectors": {
 		"defaultRequire": 1
