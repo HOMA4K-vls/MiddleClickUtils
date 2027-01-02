@@ -1,22 +1,18 @@
-MiddleClickUtils
+# MiddleClickUtils
 
-Небольшой и удобный клиентский мод для Minecraft 1.21.11 (Fabric), который позволяет в один клик скопировать название предмета, его ID, сообщение из чата или координаты с помощью колёсика мыши (СКМ).
+A lightweight client-side mod for **Minecraft 1.21.11 (Fabric)** that lets you copy item names, item IDs, chat messages, or coordinates in a single click using your middle mouse button (MMB).
 
-Что умеет мод и как пользоваться
+## Features & Controls
 
+### In Inventory & Containers
+* **`Shift + MMB`** on an item copies its display name to the clipboard.
+* **`Ctrl + MMB`** on an item copies its technical ID (e.g., `minecraft:cat_spawn_egg`).
 
-В инвентаре и сундуках
+### In Chat (while chat is open)
+* **`Ctrl + MMB`** — copies your current coordinates (`X Y Z`).
+* **`Shift + MMB`** on a message — automatically extracts and copies coordinates from the line (if present) or copies the entire message text.
 
- Shift + СКМ по предмету копирует его обычное название.
- Ctrl + СКМ по предмету копирует его ID (например, minecraft:cat_spawn_egg)
-
-В чате (когда чат открыт)
-
- Ctrl + СКМ копирует ваши текущие координаты (X Y Z).
- Shift + СКМ по сообщению вытаскивает из строчки координаты (если они там есть) или просто копирует весь текст сообщения.
-
-Как установить
-
-1. Поставьте Fabric Loader и Fabric API для версии 1.21.11.
-2. Скачайте middleclickutils-1.0.0.jar во вкладке Releases.
-3. Закиньте скачанный .jar файл в папку .minecraft/mods.
+## Installation
+1. Install [Fabric Loader](https://fabricmc.net) and [Fabric API](https://modrinth.com) for **Minecraft 1.21.11**.
+2. Download `middleclickutils-1.0.0.jar` from the **Versions** tab (or [GitHub Releases](https://github.com)).
+3. Drop the downloaded `.jar` file into your `.minecraft/mods` folder.
