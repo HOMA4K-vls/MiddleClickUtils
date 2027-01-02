@@ -9,8 +9,8 @@ A lightweight client-side mod for **Minecraft 1.21.11 (Fabric)** that lets you c
 * **`Ctrl + MMB`** on an item copies its technical ID (e.g., `minecraft:cat_spawn_egg`).
 
 ### In Chat (while chat is open)
-* **`Ctrl + MMB`** — copies your current coordinates (`X Y Z`).
-* **`Shift + MMB`** on a message — automatically extracts and copies coordinates from the line (if present) or copies the entire message text.
+* **`Ctrl + MMB`** - copies your current coordinates (`X Y Z`).
+* **`Shift + MMB`** on a message - automatically extracts and copies coordinates from the line (if present) or copies the entire message text.
 
 ## Installation
 1. Install [Fabric Loader](https://fabricmc.net) and [Fabric API](https://modrinth.com) for **Minecraft 1.21.11**.
